@@ -10,6 +10,14 @@
 
 ---
 
+## 🏆 MCPRush
+
+<p align="center">
+  <a href="https://mcprush.com/to/llm-router-mcp?ref=badge">
+    <img width="380" height="200" src="https://mcprush.com/badge/llm-router-mcp/card.svg" alt="LLM Router MCP server" />
+  </a>
+</p>
+
 ## ✨ What is this?
 
 `llm-router-mcp` is a **Model Context Protocol (MCP) server** that acts as an intelligent dispatcher for your AI workloads. Instead of hardcoding a single LLM into your workflow, the router analyses the intent of each prompt and automatically selects the most cost-effective and capable model for that specific task type.
